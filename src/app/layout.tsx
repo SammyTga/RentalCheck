@@ -19,6 +19,26 @@ const sourceSans = Source_Sans_3({
 export const metadata: Metadata = {
   title: "RentalCheck.co.nz",
   description: "Search an address for issues tenants have logged.",
+  openGraph: {
+    title: "RentalCheck.co.nz",
+    description: "Search an address to see issues tenants have logged.",
+    url: "https://rentalcheck.co.nz",
+    siteName: "RentalCheck",
+    images: [
+      {
+        url: "/rentalcheck-logo.png",
+        alt: "RentalCheck",
+      },
+    ],
+    locale: "en_NZ",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "RentalCheck.co.nz",
+    description: "Search an address to see issues tenants have logged.",
+    images: ["/rentalcheck-logo.png"],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
